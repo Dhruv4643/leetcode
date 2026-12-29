@@ -4,13 +4,16 @@ class Solution {
         helper(0,res , nums, new ArrayList<>());
         return res;
     }
-    public void helper(int i,List<List<Integer>> res,int[] nums,List<Integer> curr){
-        res.add(new ArrayList<>(curr));
-        for(int k=i;k<nums.length;k++){
-            curr.add(nums[k]);
-            helper(k+1,res,nums,curr);
-            curr.remove(curr.size()-1);
+    public List<List<Integer>> helper(int i,List<List<Integer>> res,int[] nums,List<Integer> curr){
+        if(i==nums.length){
+            res.add(new ArrayList<>(curr));
+            return res;
         }
-        
+            curr.add(nums[i]);
+            helper(i+1,res,nums,curr);
+            curr.remove(curr.size()-1);
+            helper(i+1,res,nums,curr);
+        return res;
     }
 }
+
