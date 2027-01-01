@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0223-rectangle-area](https://github.com/Dhruv4643/leetcode/tree/master/0223-rectangle-area) |
 | [0343-integer-break](https://github.com/Dhruv4643/leetcode/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Dhruv4643/leetcode/tree/master/0357-count-numbers-with-unique-digits) |
+| [0372-super-pow](https://github.com/Dhruv4643/leetcode/tree/master/0372-super-pow) |
 | [0415-add-strings](https://github.com/Dhruv4643/leetcode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Dhruv4643/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dhruv4643/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -388,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Dhruv4643/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0372-super-pow](https://github.com/Dhruv4643/leetcode/tree/master/0372-super-pow) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -530,4 +532,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Dhruv4643/leetcode/tree/master/1791-find-center-of-star-graph) |
+## Euler's Totient Function
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Dhruv4643/leetcode/tree/master/0372-super-pow) |
+## Euler's Theorem
+|  |
+| ------- |
+| [0372-super-pow](https://github.com/Dhruv4643/leetcode/tree/master/0372-super-pow) |
 <!---LeetCode Topics End-->
